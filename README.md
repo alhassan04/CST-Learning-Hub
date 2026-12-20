@@ -42,8 +42,8 @@ All pages share a single stylesheet: [`style.css`](style.css).
 No build tools needed — just clone the repo and open `Home.html` in any browser:
 
 ```bash
-git clone <repo-url>
-cd <repo-folder>
+git clone https://github.com/alhassan04/CST-Learning-Hub
+cd CST-Learning-Hub
 xdg-open Home.html   # or double-click the file
 ```
 
