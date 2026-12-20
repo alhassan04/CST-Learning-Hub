@@ -1,0 +1,35 @@
+body{
+    background-color: #EEF3FE;
+}
+
+.centered{
+    text-align: center;
+}
+
+h1, .purple{
+    color: darkmagenta;
+}
+
+h1{
+    color: darkviolet
+}
+
+h2{
+    color: blueviolet;
+}
+
+h3{
+    color: green;
+}
+
+.white{
+    background-color: white;
+}
+
+.marked{
+    background-color: yellow;
+}
+
+.copy_rights{
+    color: gray
+}
