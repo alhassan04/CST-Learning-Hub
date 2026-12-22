@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | CST Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="centered">
+        <a class="main_bar" href="Home.html">Home</a>
+        <a class="main_bar" href="Main.html">Main page</a>
+        <a class="main_bar" href="Contact.html">Contact us</a>
+        <a class="main_bar" href="Timetable.html">Timetable</a>
+        <a class="main_bar" href="Help.html">Help</a>
+        <a class="main_bar" href="Register.html">Register</a>
+        <a class="main_bar" href="Login.html">Login</a>
+    </div>
+    <br>
+    <h1 class="centered">Join the CST Learning Hub</h1>
+    <form action="https://formkeep.com/f/595ca04484fb"
+      accept-charset="UTF-8"
+      enctype="multipart/form-data"
+      method="POST"
+      class="centered">
+
+        <fieldset>
+            <legend>Registration Form</legend>
+
+            <label for="first_name">First name</label>
+            <input type="text" id="first_name" name="first_name" placeholder="Enter first name" required>
+            <br>
+            <br>
+
+            <label for="last_name">Last name</label>
+            <input type="text" id="last_name" name="last_name" placeholder="Enter last name" required>
+            <br>
+            <br>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <br>
+            <br>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Choose a password" required>
+            <br>
+            <br>
+
+            <input type="radio" id="gender_male" name="gender" value="male">
+            <label for="gender_male">Male</label>
+            <input type="radio" id="gender_female" name="gender" value="female">
+            <label for="gender_female">Female</label>
+            <br>
+            <br>
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="" selected disabled>Select a country</option>
+                <optgroup label="Africa">
+                    <option value="eg">Egypt</option>
+                </optgroup>
+                <optgroup label="Asia">
+                    <option value="sa">Saudi Arabia</option>
+                    <option value="ae">United Arab Emirates</option>
+                </optgroup>
+                <optgroup label="English">
+                    <option value="us">United States</option>
+                    <option value="uk">United Kingdom</option>
+                </optgroup>
+            </select>
+            <br>
+            <br>
+
+            <label for="birth_month">Month</label>
+            <select id="birth_month" name="birth_month">
+                <option value="" selected disabled>Month</option>
+                <option value="01">January</option>
+                <option value="02">February</option>
+                <option value="03">March</option>
+                <option value="04">April</option>
+                <option value="05">May</option>
+                <option value="06">June</option>
+                <option value="07">July</option>
+                <option value="08">August</option>
+                <option value="09">September</option>
+                <option value="10">October</option>
+                <option value="11">November</option>
+                <option value="12">December</option>
+            </select>
+            <label for="birth_day">Day</label>
+            <input type="number" id="birth_day" name="birth_day" placeholder="DD" min="1" max="31">
+            <label for="birth_year">Year</label>
+            <input type="number" id="birth_year" name="birth_year" placeholder="YYYY" min="1900" max="2026">
+            <br>
+            <br>
+
+            <fieldset>
+                <legend>Interests</legend>
+                <input type="checkbox" id="int_sports" name="interests" value="sports">
+                <label for="int_sports">Sports</label>
+                <input type="checkbox" id="int_music" name="interests" value="music">
+                <label for="int_music">Music</label>
+                <input type="checkbox" id="int_reading" name="interests" value="reading_books">
+                <label for="int_reading">Reading books</label>
+                <input type="checkbox" id="int_gaming" name="interests" value="gaming">
+                <label for="int_gaming">Gaming</label>
+                <input type="checkbox" id="int_travel" name="interests" value="travel">
+                <label for="int_travel">Travel</label>
+            </fieldset>
+            <br>
+
+            <fieldset>
+                <legend>Bio</legend>
+                <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Tell us about yourself"></textarea>
+            </fieldset>
+            <br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+        </fieldset>
+    </form>
+    <br>
+    <div class="centered">
+        <p>Already registered? <a href="Login.html">Log in</a> | <a href="Home.html">Home</a></p>
+        <p>&copy; 2026 CST Learning Hub. All rights reserved.</p>
+    </div>
+</body>
+</html>
